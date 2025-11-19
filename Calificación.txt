@@ -1,0 +1,5 @@
+Muy bien los datos informativos!!!
+Por favor también agregue el número de la tarea en cada archivo!!!
+Calificación: 2.5/3
+
+NOTA: NO DEBE CAMBIAR EL NOMBRE AL ARCHIVO PRINCIPAL (Main.java)
